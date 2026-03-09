@@ -14,7 +14,3 @@ Python Automation Engineer with 3+ years of experience.
 - DevOps
 - CI/CD
 - Playwright
-
-## Projects
-- Selenium Automation Framework
-- Python OOP Projects
